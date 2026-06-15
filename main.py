@@ -1,5 +1,7 @@
 import random
 
+# Lijst met woorden voor het spel
+
 woorden = [
     "informatica",
     "informatiekunde",
@@ -13,73 +15,7 @@ woorden = [
     "universiteit",
 ]
 
-# Galg-tekeningen
-galg = [
-    """
-     +---+
-     |   |
-         |
-         |
-         |
-         |
-    =========
-    """,
-    """
-     +---+
-     |   |
-     O   |
-         |
-         |
-         |
-    =========
-    """,
-    """
-     +---+
-     |   |
-     O   |
-     |   |
-         |
-         |
-    =========
-    """,
-    """
-     +---+
-     |   |
-     O   |
-    /|   |
-         |
-         |
-    =========
-    """,
-    """
-     +---+
-     |   |
-     O   |
-    /|\\  |
-         |
-         |
-    =========
-    """,
-    """
-     +---+
-     |   |
-     O   |
-    /|\\  |
-    /    |
-         |
-    =========
-    """,
-    """
-     +---+
-     |   |
-     O   |
-    /|\\  |
-    / \\  |
-         |
-    =========
-    """
-]
-
+# Spelfunctie
 
 def speel_galgje():
     woord = random.choice(woorden)
@@ -125,7 +61,6 @@ def speel_galgje():
     else:
         print("\n Jammer! Helaas verloren.")
         print("Het woord was:", woord)
-
 
 # Hoofdprogramma
 while True:
