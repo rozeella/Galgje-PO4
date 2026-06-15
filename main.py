@@ -15,7 +15,7 @@ woorden = [
     "universiteit",
 ]
 
-# Spelfunctie
+# Functie om het spel Galgje te spelen
 
 def speel_galgje():
     woord = random.choice(woorden)
