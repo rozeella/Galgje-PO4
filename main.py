@@ -1,6 +1,6 @@
 import random
 
-# Lijst met woorden voor het spel
+#Lijst met woorden voor het spel
 
 woorden = [
     "informatica",
@@ -15,7 +15,7 @@ woorden = [
     "universiteit",
 ]
 
-# Functie om het spel Galgje te spelen
+#Functie om het spel Galgje te spelen
 
 def speel_galgje():
     woord = random.choice(woorden)
